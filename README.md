@@ -1,6 +1,6 @@
 # calmci-speedup-examples
 
-Eleven example GitHub Actions workflows for speeding up CI, plus a tiny sample project they run against. The workflows are the examples used in a CI speed-up guide. They live in `.github/workflows/` while they are being test-run; the test results are recorded below.
+Eleven example GitHub Actions workflows for speeding up CI, plus a tiny sample project they run against. The workflows are the examples used in a CI speed-up guide. They were test-run from `.github/workflows/`; they now sit in `workflows/` so they do not run on every push (and the nightly ones do not run every night). To use one, copy it into `.github/workflows/` of your own repository.
 
 Maintained by [baistiac](https://github.com/baistiac). MIT licensed (see `LICENSE`).
 
@@ -31,4 +31,4 @@ All actions are pinned to full commit SHAs, and every job has `permissions` and 
 
 ## Test runs
 
-See [TEST-RUNS.md](TEST-RUNS.md) for the runs and results.
+See [TEST-RUNS.md](TEST-RUNS.md) for the runs and results (linked to the actual runs).
