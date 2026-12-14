@@ -43,7 +43,7 @@ jobs:
             CHANGED="src/"
           fi
 
-          if printf '%s\n' "$CHANGED" | grep -Eq '^(src/|package\.json|package-lock\.json|\.github/workflows/)'; then
+          if printf '%s\n' "$CHANGED" | grep -Eq '^(src/|tests/|package\.json|package-lock\.json|\.github/workflows/)'; then
             echo "app=true" >> "$GITHUB_OUTPUT"
             echo "docs_only=false" >> "$GITHUB_OUTPUT"
           else
