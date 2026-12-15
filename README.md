@@ -32,3 +32,10 @@ All actions are pinned to full commit SHAs, and every job has `permissions` and 
 ## Test runs
 
 See [TEST-RUNS.md](TEST-RUNS.md) for the runs and results (linked to the actual runs).
+
+## Related
+
+These workflows are free (MIT) and work on their own. They are the examples from my paid [GitHub Actions CI Speed-Up Guide](https://buy.polar.sh/polar_cl_fWhAqV3aN3KGwGvwAwUsbLN0ns5hgoR3BOMFu05EHAS?utm_source=github&utm_medium=readme&utm_campaign=speedup-guide&utm_content=readme) (US$7, one-time). Disclosure: I wrote the guide and sell it. The guide explains why each change helps and how to measure it on your own repository.
+
+- [calmci-lite](https://github.com/baistiac/calmci-lite): two free, commented workflows (workflow hygiene check and a minimal CI gate).
+- [PinLens](https://marketplace.visualstudio.com/items?itemName=baistiac.pinlens): free VS Code extension for SHA-pinned GitHub Actions.
